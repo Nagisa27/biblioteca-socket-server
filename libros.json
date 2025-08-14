@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1755052358940,
+    "carrera": "Desarrollo de software",
+    "titulo": "Aprende Java en un fin de semana",
+    "autor": "Alfredo Moreno Muñoz",
+    "editorial": "Independently Published",
+    "descripcion": "Aprende programacion en Java ",
+    "paginas": "166",
+    "dimensiones": {
+      "alto_cm": "22",
+      "largo_cm": "18",
+      "ancho_cm": "14"
+    },
+    "idioma": "Español",
+    "anio_publicacion": "2020",
+    "anio_adquisicion": "2025",
+    "fecha_registro": "2025-08-13T02:32:38.352380",
+    "ubicacion": "Estanteria 1",
+    "imagenUrl": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1654876349i/61262123.jpg",
+    "signatura": "ISTPET-MA-000000-000002/512.897/P4381/Ej. 1"
+  },
+  {
+    "id": 1755063922804,
+    "carrera": "Desarrollo de software",
+    "titulo": "Manual de estilo para el desarrollo ágil de software",
+    "autor": "Robert C. Martin",
+    "editorial": "Pearson",
+    "descripcion": "",
+    "paginas": "320",
+    "dimensiones": {
+      "alto_cm": "20",
+      "largo_cm": "12",
+      "ancho_cm": "5"
+    },
+    "idioma": "Español",
+    "anio_publicacion": "2009",
+    "anio_adquisicion": "2024",
+    "fecha_registro": "2025-08-13T05:45:22.078911",
+    "ubicacion": "Estanteria 1",
+    "imagenUrl": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1396795507i/21853078.jpg",
+    "signatura": "ISTPET-MA-000000-000002/512.897/P4382/Ej. 1"
+  }
+]

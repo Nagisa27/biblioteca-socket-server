@@ -1,0 +1,22 @@
+[
+  {
+    "name": "David",
+    "lastName": "Tapia",
+    "email": "davidats27@gmail.com",
+    "password": "1234",
+    "image": "/data/user/0/com.example.flutter_application_1/cache/9c17c43a-2720-44dc-9362-ff69dd3fdcde/37.jpg"
+  },
+  {
+    "name": "Katy",
+    "lastName": "Lucas",
+    "email": "katy@gmail.com",
+    "password": "123456"
+  },
+  {
+    "name": "Andy",
+    "lastName": "Jacome",
+    "email": "andy@gmail.com",
+    "password": "1234",
+    "image": null
+  }
+]
