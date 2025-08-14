@@ -1,0 +1,29 @@
+{
+  "name": "biblioteca-socket-server",
+  "version": "1.0.0",
+  "description": "Servidor TCP para biblioteca con sockets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://Nagisa27@github.com/Nagisa27/biblioteca-socket-server.git"
+  },
+  "keywords": [
+    "socket",
+    "tcp",
+    "nodejs",
+    "biblioteca"
+  ],
+  "author": "Nagisa27",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nagisa27/biblioteca-socket-server/issues"
+  },
+  "homepage": "https://github.com/Nagisa27/biblioteca-socket-server#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
